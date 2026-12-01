@@ -28,7 +28,7 @@ Este projeto foi desenvolvido como atividade educacional com o objetivo de apres
 
 ## Acesso ao projeto
 
-**Link do site:** será adicionado após a publicação no GitHub Pages.
+**Link do site: https://rickzinno.github.io/projeto-mobilidade/.
 
 ## Autoria
 
